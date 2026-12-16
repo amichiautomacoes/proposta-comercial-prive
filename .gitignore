@@ -1,0 +1,8 @@
+.next/
+out/
+node_modules/
+.vercel/
+.taste-skill/
+.impeccable/
+*.tsbuildinfo
+next-env.d.ts
